@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "minecraft": "1.20.1",
+  "loader": "neoforge-47.1.106",
+  "version": "1.0.0",
+  "mods": [
+    {
+      "name": "Create 1.20.1 0.5.1.j",
+      "filename": "create-1.20.1-0.5.1.j.jar",
+      "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/6R069CcK/create-1.20.1-0.5.1.j.jar",
+      "sha512": "893b531f7d93e30561024087b8718934fc2bb93c4f3f40edff5346f18e0330c8d3524f1ebef50d90e91a20f7a679ef6da44dd9b6e68292afe28b1b88fa7f07fb",
+      "size": 15583566
+    },
+    {
+      "name": "Steam 'n' Rails 1.6.7 Forge 1.20.1",
+      "filename": "Steam_Rails-1.6.7+forge-mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/ZzjhlDgM/versions/pklcGSDf/Steam_Rails-1.6.7%2Bforge-mc1.20.1.jar",
+      "sha512": "1cd28a5c4c0544f6164ff9f95fc408b5149f968c7531d98dde02df75e5e59ef616b861c8a2232eaa2216cc4c34ca50957e7d134466ad2b6f8e1ed3f8cf426808",
+      "size": 9997801
+    },
+    {
+      "name": "[Forge 1.20.1] 11.13.3",
+      "filename": "Jade-1.20.1-Forge-11.13.3.jar",
+      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/xJQHCmWJ/Jade-1.20.1-Forge-11.13.3.jar",
+      "sha512": "72025c4ad6d26522bafe3d5d6ac9d4702c006a868312cb34df8a7a2398a4618205839607b129c167fd176e58cb7655f08e3afbf1993925c80d4fcc559c45a037",
+      "size": 553487
+    }
+  ]
+}
