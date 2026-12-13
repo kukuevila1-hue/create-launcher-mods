@@ -26,20 +26,6 @@
       "size": 553487
     },
     {
-      "name": "1.20.1-3.26.27.2293",
-      "filename": "sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
-      "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/WVSWWqHW/sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
-      "sha512": "36f0ac4b20237f1e2fb5c5559f1cb2a528a45dc6e9e0a4ee8623ce1f435682083caff88cfdd223c11f2239c186a505f8d6b4ac7f35642aa48704f990a5a1abc8",
-      "size": 1350084
-    },
-    {
-      "name": "1.20.1-1.5.47.2523",
-      "filename": "sophisticatedcore-1.20.1-1.5.47.2523.jar",
-      "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/dhjpc9g6/sophisticatedcore-1.20.1-1.5.47.2523.jar",
-      "sha512": "92fbb2ba92749d7fdf5a8aa16e282da0389e2ea1eed4f792ddbfa580d35637b8b6d17efc9586443893c1cdb83ab5ccc11aeb543c5bb3d4d485660f3f7b572b8a",
-      "size": 1811716
-    },
-    {
       "name": "Farmer's Delight 1.3.4 - 1.20.1",
       "filename": "FarmersDelight-1.20.1-1.3.4.jar",
       "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/SiIpcZzM/FarmersDelight-1.20.1-1.3.4.jar",
@@ -59,6 +45,20 @@
       "url": "https://cdn.modrinth.com/data/x49wilh8/versions/8NFtB5tG/design_decor-0.2a-1.20.1.jar",
       "sha512": "ec1a1769039e9b13713c7ac10a44f7910ab4881284344b200ccfec202122eb8ef002817fac05a3cf269937e44438102325ea77de047edd110f7b701fae7feb01",
       "size": 1593752
+    },
+    {
+      "name": "Sophisticated Backpacks 1.20.1-3.21.2.1163",
+      "filename": "sophisticatedbackpacks-1.20.1-3.21.2.1163.jar",
+      "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/eM4nJ65h/sophisticatedbackpacks-1.20.1-3.21.2.1163.jar",
+      "sha512": "17caa89ae478fd6bfa8617aefefd4ef5b6585f44aa5734579a10f77628ada12981f7a4a4e43375a42929b20b94eaa125e57af4fe140997ccf3a3620c59e5e903",
+      "size": 882059
+    },
+    {
+      "name": "Sophisticated Core 1.20.1-1.0.5.822",
+      "filename": "sophisticatedcore-1.20.1-1.0.5.822.jar",
+      "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/QpuYgO5Q/sophisticatedcore-1.20.1-1.0.5.822.jar",
+      "sha512": "08b726814c070599911faad1c1ec36e37ecbc0dab6f149a2cb143b50a6462db18fdb44c365ea46d061e97f3c8f6746fefb58d7fc3b5ab0dbd1040aa4e9c0800d",
+      "size": 1123771
     }
   ]
 }
