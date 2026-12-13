@@ -1,0 +1,39 @@
+name: Aeronautics custom mods
+on:
+  push:
+    paths:
+      - 'custom-mods-1.21.1/**'
+      - 'modrinth-mods-1.21.1.json'
+      - '.github/workflows/aeronautics.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: aeronautics
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, re, subprocess, urllib.parse
+          P = pathlib.Path
+          mods = json.loads(P('modrinth-mods-1.21.1.json').read_text())
+          for path in sorted(P('custom-mods-1.21.1').glob('*.jar')):
+              if path.is_symlink(): raise ValueError(path)
+              data = path.read_bytes()
+              rev = subprocess.check_output(['git','log','-1','--format=%H','--',str(path)],text=True).strip()
+              url = 'https://raw.githubusercontent.com/kukuevila1-hue/create-launcher-mods/'+rev+'/'+urllib.parse.quote(str(path))
+              mods.append(dict(name=path.stem,filename=path.name,url=url,size=len(data),sha512=hashlib.sha512(data).hexdigest()))
+          assert len({m['filename'].lower() for m in mods}) == len(mods)
+          for m in mods:
+              assert re.fullmatch(r'[A-Za-z0-9_+(). -]+[.]jar',m['filename']) and m['url'].startswith('https://') and re.fullmatch('[a-f0-9]{128}',m['sha512'])
+          P('modlist-1.21.1.json').write_text(json.dumps(dict(format=1,minecraft='1.21.1',loader='neoforge-21.1.268',mods=mods),indent=2))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add modlist-1.21.1.json
+          git diff --cached --quiet || (git commit -m "Update Aeronautics mods" && git push)
